@@ -123,3 +123,25 @@ Service 를 사용하여 무중단 배포 구현 Docker base image 를 활용해
 - 형상관리시스템(Gitlab)에 플랫폼 소스코드 관리
 
 
+
+[프로젝트 개요]
+1. 소스코드 배포 시 다운타임 5분 이상 발생
+2. 서비스 연속성 개선
+[담당 역할 및 성과]
+[사용 기술]
+1. Gitlab-runner CI 도구 구축
+2. Azure App Service Slot 생성
+3. Azure Service Principal 생성 > 빌드 도구 maven pom.xml 
+
+1. 담당 역할: 
+- Azure Resource 생성 및 필수 권한 세팅
+- CI/CD 파이프라인 구축
+- 운영 비용 절감 개선
+2. 기여도:
+- 100%
+3. 성과: 
+- 중단 배포(App Service Direct 배포) > 무중단 배포(App Service Slot 사용), 서비스 연속성 증가
+- 계정 인증 방식(유효 기간 90일)을 Key 값 인증 방식(유효 기간 730일)으로 변경하여 불필요한
+작업 감소, 계정 생성 비용 절감
+- App Service Slot 교환을 통해 배포 후 Issue 발생 시 신속한 원복 가능
+
