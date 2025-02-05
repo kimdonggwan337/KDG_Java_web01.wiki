@@ -28,6 +28,43 @@ Welcome to the KDG_Java_web01 wiki!
 [경력 기술]
 
 
+- 기간: B2C 플랫폼 서비스(5 종 56 개) (15개월)
+- 성과(1줄) 
+GitLab CI/CD 파이프라인과 Azure Cloud를 연동해 배포 자동화를 구현함으로써 배포 시간을 70% 단축 및 휴먼 에러 감소.
+
+- 역할(5줄 이내)
+
+GitLab CI/CD 파이프라인과 Azure Cloud 서비스 간의 연동 이슈를 분석하고, Gitlab을 사용하여 기존 수동 배포 프로세스를 자동화하여 팀원들이 반복적인 작업에서 벗어나 핵심 업무에 집중할 수 있도록 CI/CD 파이프 라인 구축을 했으며, 개발팀과 운영팀 간의 파이프 라인 이해도와 협업을 강화하기 위해 GitLab CI/CD 파이프 라인과 Azure Cloud 연동 과정을 문서화하고, 사용법 교육을 진행했습니다.
+
+- 기술 
+도구/툴: GitLab CI/CD, maven, gradle, Azure Cloud Services(App Service, Kubernetes, Container Registry, Service Picipal), Docker, Bash Script
+프로세스 이해: CI/CD 파이프라인 설계 및 구현, 클라우드 리소스 관리, DevOps 프로세스 이해, Azure 리소스 사용에 따른 보안 및 권한 관리
+
+
+
+
+
+[경력 기술]
+
+
+- 기간(3개월 ~15개월)
+- 성과(1줄) 
+How + Result
+
+- 역할(5줄 이내)
+문제 해결에서의 역할:
+의사소통에서의 역할:
+생산성 향상에서의 역할:
+
+
+- 기술 
+
+도구나 툴
+법적인 요소나 프로세스의 이해
+
+
+
+
 
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 
