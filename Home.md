@@ -14,7 +14,7 @@ Welcome to the KDG_Java_web01 wiki!
 
 
 
-ㅁㅁㅁ
+
 
 
 [지원동기 및 입사 후 포부]
